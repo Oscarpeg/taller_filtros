@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfiltros.a CMakeFiles/filtros.dir/src/convolucion.cpp.o CMakeFiles/filtros.dir/src/log_filter.cpp.o CMakeFiles/filtros.dir/src/zero_crossing.cpp.o CMakeFiles/filtros.dir/src/sobel_filter.cpp.o CMakeFiles/filtros.dir/src/scharr_filter.cpp.o CMakeFiles/filtros.dir/src/laplaciano_filter.cpp.o CMakeFiles/filtros.dir/src/sobel_magnitude.cpp.o CMakeFiles/filtros.dir/src/canny_filter.cpp.o
+/usr/bin/ranlib libfiltros.a

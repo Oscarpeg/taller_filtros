@@ -1,0 +1,10 @@
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/filtros.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/log_filter.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/zero_crossing.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/sobel_filter.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/scharr_filter.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/laplaciano.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/sobel_magnitude.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/canny_filter.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/edit_cache.dir
+/Users/oscarpenuela/Desktop/taller_bordes/build/CMakeFiles/rebuild_cache.dir
